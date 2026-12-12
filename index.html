@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Premium Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+
+        <a href="#home" class="brand">
+            <img src="logo.png" alt="ShopEase Logo">
+            <span>ShopEase<span class="dot">.</span></span>
+        </a>
+
+        <nav id="navbar">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#arrivals">New Arrivals</a>
+            <a href="#offers">Offers</a>
+            <a href="#newsletter">Contact</a>
+
+            <a href="#" class="cart-link" id="openCart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </a>
+
+            <button id="closeMenu" class="mobile-close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </nav>
+
+        <div class="mobile-icons">
+
+            <button id="mobileCart">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </button>
+
+            <button id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                <i class="fa-solid fa-star"></i>
+                New Season Collection
+            </span>
+
+            <h4>Trade-in-offer</h4>
+
+            <h1>
+                Super Value Deals
+                <span>On All Products</span>
+            </h1>
+
+            <p>
+                Discover your style with our exclusive collection.
+                Find your favourite fashion at amazing prices.
+            </p>
+
+            <a href="#products" class="hero-btn">
+                Shop Now
+                <img src="button.png" alt="">
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <div class="hero-note">
+                <i class="fa-solid fa-truck-fast"></i>
+                Free delivery on selected orders
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+            <span>STYLE</span>
+            <span>YOUR WAY</span>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+
+        <div class="feature-box">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Free Shipping</h3>
+            <p>On selected orders</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <h3>Online Order</h3>
+            <p>Easy shopping experience</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fa-solid fa-piggy-bank"></i>
+            <h3>Save Money</h3>
+            <p>Best prices guaranteed</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fa-solid fa-tags"></i>
+            <h3>Promotions</h3>
+            <p>Special offers for you</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fa-solid fa-heart"></i>
+            <h3>Happy Shopping</h3>
+            <p>Fashion you will love</p>
+        </div>
+
+        <div class="feature-box">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>We are here to help</p>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section id="products" class="section">
+
+        <div class="section-heading">
+
+            <span>OUR COLLECTION</span>
+
+            <h2>Featured Products</h2>
+
+            <p>Summer Collection – New Modern Designs</p>
+
+        </div>
+
+        <div class="product-grid" id="featuredProducts"></div>
+
+    </section>
+
+
+    <!-- PROMOTIONAL BANNER -->
+    <section id="offers">
+
+        <div class="offer-content">
+
+            <span>LIMITED TIME OFFER</span>
+
+            <h2>Up to 70% Off</h2>
+
+            <p>On All T-Shirts & Accessories</p>
+
+            <a href="#products" class="offer-btn">
+                Explore More
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEW ARRIVALS -->
+    <section id="arrivals" class="section">
+
+        <div class="section-heading">
+
+            <span>JUST ARRIVED</span>
+
+            <h2>New Arrivals</h2>
+
+            <p>Fresh styles for your wardrobe</p>
+
+        </div>
+
+        <div class="product-grid" id="newProducts"></div>
+
+    </section>
+
+
+    <!-- PROMOTIONAL BANNERS -->
+    <section id="small-banners" class="section">
+
+        <div class="small-banner banner-one">
+
+            <span>Crazy Deals</span>
+
+            <h2>Buy 1 Get 1 Free</h2>
+
+            <p>The best collection at amazing prices.</p>
+
+            <a href="#products">Learn More</a>
+
+        </div>
+
+        <div class="small-banner banner-two">
+
+            <span>Spring / Summer</span>
+
+            <h2>Upcoming Season</h2>
+
+            <p>Discover your next favourite outfit.</p>
+
+            <a href="#arrivals">Explore Collection</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="section">
+
+        <div class="newsletter-text">
+
+            <h2>Sign Up For Newsletter</h2>
+
+            <p>
+                Get updates about our latest products and
+                <span>special offers.</span>
+            </p>
+
+        </div>
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit">Sign Up</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="section">
+
+        <div class="footer-top">
+
+            <!-- WEBSITE INFORMATION -->
+            <div class="footer-about">
+
+                <a href="#home" class="brand">
+
+                    <img src="logo.png" alt="ShopEase">
+
+                    <span>ShopEase<span class="dot">.</span></span>
+
+                </a>
+
+                <p>
+                    Your style, your choice. Discover premium fashion
+                    at prices you'll love.
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT DETAILS -->
+            <div class="footer-contact">
+
+                <h3>Contact Details</h3>
+
+                <p>
+                    <i class="fa-solid fa-user"></i>
+                    <strong>Website Owner:</strong>
+                    Omsai Dongapure
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    India
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <strong>Email:</strong>
+                </p>
+
+                <p>
+                    <a href="mailto:omsaidongapure2@gmail.com">
+                        omsaidongapure2@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#products">Shop</a>
+
+                <a href="#arrivals">New Arrivals</a>
+
+                <a href="#offers">Offers</a>
+
+                <a href="#newsletter">Contact</a>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="Pinterest">
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="copyright">
+
+            <p>
+                © 2026 ShopEase. All Rights Reserved.
+            </p>
+
+            <p>
+                Designed & Developed by
+                <strong>Omsai Dongapure</strong>
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:omsaidongapure2@gmail.com">
+                    omsaidongapure2@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- CART OVERLAY -->
+    <div id="cartOverlay"></div>
+
+
+    <!-- SHOPPING CART SIDEBAR -->
+    <aside id="cartPanel">
+
+        <div class="cart-header">
+
+            <h2>My Shopping Bag</h2>
+
+            <button id="closeCart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Total: ₹<span id="cartTotal">0</span>
+            </h3>
+
+            <button id="checkoutButton">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
