@@ -5,7 +5,7 @@ ShopEase is a modern, stylish, and responsive e-commerce fashion website develop
 
 ## 🌐 Live Demo
 
-Add your deployed website link here.
+http://127.0.0.1:5500/index.html#newsletter
 
 ## ✨ Features
 
