@@ -4,6 +4,7 @@
 ShopEase is a modern, stylish, and responsive e-commerce fashion website developed using HTML, CSS, and JavaScript. It provides an attractive shopping experience with a clean user interface, featured products, new arrivals, promotional offers, and an interactive shopping cart.
 
 ## 🌐 Live Demo
+open in windows or pc
 
 http://127.0.0.1:5500/index.html#newsletter
 
